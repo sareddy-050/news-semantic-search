@@ -1,0 +1,13 @@
+# Python dependencies for News Semantic Search Engine
+# Install with: pip install -r requirements.txt
+
+# Endee Python SDK — connects to the Endee vector database
+endee
+
+# Sentence Transformers — converts text to embeddings (vectors)
+# Uses the "all-MiniLM-L6-v2" model by default (~90MB download on first run)
+sentence-transformers>=2.7.0
+
+# PyTorch (CPU-only) — required by sentence-transformers
+# Remove "+cpu" if you have a CUDA GPU for faster inference
+torch>=2.2.0
